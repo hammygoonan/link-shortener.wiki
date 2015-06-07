@@ -2,10 +2,7 @@
 
 ## Todo
 - [ ] Add better description to wiki
-- [ ] User admin section
-- [ ] Create invite code section
- - [ ] Ensure invites can only be created once per email
- - [ ] Can't sign up if email already exists
-- [ ] Email validation (possibly using [WTF](https://flask-wtf.readthedocs.org/en/latest/))
+- [ ] Admin section
 - [ ] Custom links (ie define the 'slug')
-- [ ] Better Logging
+- [ ] Ongoing checking of link status. Perhaps using [Celery](http://www.celeryproject.org/)
+- [ ] Implement [WTF](https://flask-wtf.readthedocs.org/en/latest/)(?)
